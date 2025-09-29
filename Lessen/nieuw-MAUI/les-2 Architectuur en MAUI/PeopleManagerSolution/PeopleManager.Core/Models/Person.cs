@@ -15,5 +15,7 @@ namespace PeopleManager.Core.Models
         public string LastName { get; set; }
 
         public DateOnly DateOfBirth { get; set; }
+
+        public string BirthPlace { get; set; }
     }
 }

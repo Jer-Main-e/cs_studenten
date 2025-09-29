@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
+using PeopleManager.Core.Data;
 using PeopleManager.Core.Models;
 using PeopleManager.Core.Services;
 using System.Collections.ObjectModel;
@@ -18,11 +19,11 @@ namespace PeopleManager.App.ViewModels
             PeopleCollection = new ObservableCollection<Person>(_peopleService.GetAllPeople());
         }
 
-        //public PeopleViewModel()
-        //{
-        //    _peopleService = new PeopleService(new PeopleInMemoryRepository());
-        //    //_peopleService = Application.Current.MainPage.Handler.MauiContext.Services.GetService<PeopleService>();
-        //    PeopleCollection = new ObservableCollection<Person>(_peopleService.GetAllPeople());
-        //}
+        public PeopleViewModel()
+        {
+            _peopleService = new PeopleService(new PeopleInMemoryRepository());
+            _peopleService = Application.Current.MainPage.Handler.MauiContext.Services.GetService<PeopleService>();
+            PeopleCollection = new ObservableCollection<Person>(_peopleService.GetAllPeople());
+        }
     }
 }

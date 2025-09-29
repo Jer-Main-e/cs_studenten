@@ -17,6 +17,7 @@
                         <Label TextColor="White" Grid.Column="0" Text="{Binding FirstName}"  />
                         <Label TextColor="White" Grid.Column="1" Text="{Binding LastName}"  />
                         <Label TextColor="White" Grid.Column="2" Text="{Binding DateOfBirth}" />
+                        <Label TextColor="White" Grid.Column="2" Text="{Binding BirthPlace}" />
                 </HorizontalStackLayout>
 
                 </DataTemplate>

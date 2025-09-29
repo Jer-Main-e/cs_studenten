@@ -24,7 +24,7 @@ namespace PeopleManager.App
             builder.Logging.AddDebug();
 #endif
 
-            //builder.Services.AddSingleton<PeopleService>();
+            builder.Services.AddSingleton<PeopleService>();
 
             builder.Services.AddSingleton<IPeopleRepository, PeopleInMemoryRepository>();
             builder.Services.AddTransient<PeopleView>().AddTransient<PeopleViewModel>().AddTransient<PeopleService>();

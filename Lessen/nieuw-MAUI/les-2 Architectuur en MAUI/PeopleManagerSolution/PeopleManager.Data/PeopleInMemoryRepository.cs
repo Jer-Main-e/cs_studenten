@@ -6,9 +6,9 @@ namespace PeopleManager.Core.Data
     public class PeopleInMemoryRepository : IPeopleRepository
     {
         List<Person> people= new List<Person>() {
-            new Person() { Id=1, FirstName="Jane", LastName="Janeson", DateOfBirth=new DateOnly(1999,1,1)},
-            new Person() { Id=2, FirstName="Nick", LastName="Nickolson", DateOfBirth=new DateOnly(2000,2,2) },
-            new Person() { Id=3, FirstName="Marie", LastName="Mariession", DateOfBirth=new DateOnly(2001,3,3)}
+            new Person() { Id=1, FirstName="Jane", LastName="Janeson", DateOfBirth=new DateOnly(1999,1,1), BirthPlace="California"},
+            new Person() { Id=2, FirstName="Nick", LastName="Nickolson", DateOfBirth=new DateOnly(2000,2,2), BirthPlace = "Houston" },
+            new Person() { Id=3, FirstName="Marie", LastName="Mariession", DateOfBirth=new DateOnly(2001,3,3), BirthPlace = "Almere"}
         };
 
         public List<Person> GetAll()
@@ -27,6 +27,7 @@ namespace PeopleManager.Core.Data
             personToUpdate.FirstName = person.FirstName;
             personToUpdate.LastName = person.LastName;
             personToUpdate.DateOfBirth = person.DateOfBirth;
+            personToUpdate.BirthPlace = person.BirthPlace;
         }
     }
 }
